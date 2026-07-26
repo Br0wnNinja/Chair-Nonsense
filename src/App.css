@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+    width:100%;
+    min-height:100%;
+}
+
+body{
+
+    font-family:"Inter",sans-serif;
+
+    color:white;
+
+    background:
+    radial-gradient(circle at top,
+    #16244d,
+    #050505 40%);
+
+    overflow-x:hidden;
+
+}
+
+body::after{
+    content:"";
+
+    position:fixed;
+    inset:0;
+
+    background:
+        radial-gradient(circle at 20% 75%,
+        rgba(40,80,255,.08),
+        transparent 45%);
+
+    pointer-events:none;
+    z-index:-1;
+}
+
+button{
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+}
+ 
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+.primary:hover{
+    transform:translateY(-4px) scale(1.02);
+}
+
+.secondary:hover{
+    transform:translateY(-4px);
+}

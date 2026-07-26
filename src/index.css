@@ -1,0 +1,37 @@
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background:
+    radial-gradient(circle at top, #16224a 0%, #050505 45%);
+  background-color: #050505;
+  overflow-x: hidden;
+}
+
+button {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    color:white;
+}
+
+p{
+    color:#c2cad9;
+}
